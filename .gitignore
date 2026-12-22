@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+.env
+.venv/
+venv/
+data/*.csv
+data/*.db
+outputs/*
+!outputs/.gitkeep
+images/*
+!images/.gitkeep
+reports/*
+!reports/.gitkeep
+.streamlit/secrets.toml
